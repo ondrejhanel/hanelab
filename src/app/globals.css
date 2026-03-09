@@ -1,0 +1,74 @@
+:root {
+  --bg-main: #070d26;
+  --bg-grid: #0b153f;
+  --panel: #0f1e55;
+  --panel-alt: #10286d;
+  --line: #2f53c9;
+  --text: #cde1ff;
+  --text-dim: #88a6e8;
+  --cyan: #4ffcff;
+  --amber: #ffcc4d;
+  --green: #9cff79;
+  --danger: #ff6363;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--text);
+  background:
+    linear-gradient(180deg, rgba(2, 6, 20, 0.95), rgba(9, 20, 66, 0.92)),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 3px,
+      rgba(17, 49, 128, 0.2) 3px,
+      rgba(17, 49, 128, 0.2) 4px
+    ),
+    radial-gradient(circle at 20% 0%, #233d9f 0%, #070d26 50%);
+  background-attachment: fixed;
+  font-family: var(--font-vt323), monospace;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: auto;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(163, 193, 255, 0.02) 0,
+    rgba(163, 193, 255, 0.02) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  box-shadow: inset 0 0 130px rgba(0, 0, 0, 0.55);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
